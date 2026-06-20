@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="160" viewBox="0 0 760 160" role="img" aria-labelledby="title desc">
+<title id="title">Tech Lab Media</title>
+<desc id="desc">Premium corporate media agency logo with TLM monogram.</desc>
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f8df9f"/>
+    <stop offset="0.48" stop-color="#c99a38"/>
+    <stop offset="1" stop-color="#7d5b18"/>
+  </linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#62d7ff"/>
+    <stop offset="1" stop-color="#6f7cff"/>
+  </linearGradient>
+</defs>
+<rect x="8" y="8" width="144" height="144" rx="34" fill="#07080d"/>
+<path d="M38 45h84v18H90v58H70V63H38z" fill="url(#gold)"/>
+<path d="M44 113V81h18v21h20v19H52c-5 0-8-3-8-8z" fill="url(#blue)" opacity=".92"/>
+<path d="M98 81h18v40H98z" fill="url(#blue)" opacity=".92"/>
+<path d="M116 81c12 2 22 11 22 24 0 11-7 20-17 24l-7-16c4-2 6-5 6-9s-3-7-7-8z" fill="url(#gold)"/>
+<text x="184" y="74" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="800" font-size="54" letter-spacing="-2" fill="#0f172a">Tech Lab</text>
+<text x="186" y="120" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="600" font-size="32" letter-spacing="7" fill="#c99a38">MEDIA</text>
+</svg>
